@@ -1,0 +1,173 @@
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe.config
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\consultanobanco.pdb
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\MySql.Data.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Buffers.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Memory.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\ZstdSharp.dll
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.pdb
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\MySql.Data.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Buffers.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Memory.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.AssemblyReference.cache
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Form1.resources
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Properties.Resources.resources
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.GenerateResource.cache
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.CoreCompileInputs.cache
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consulta.33CA56EF.Up2Date
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.exe
+C:\Users\thais\OneDrive\Área de Trabalho\consultanobanco\consultanobanco\obj\Debug\consultanobanco.pdb
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe.config
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.pdb
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\MySql.Data.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Buffers.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Memory.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\ZstdSharp.dll
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.pdb
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\MySql.Data.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Buffers.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Memory.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.AssemblyReference.cache
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Form1.resources
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Properties.Resources.resources
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.GenerateResource.cache
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.CoreCompileInputs.cache
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consulta.33CA56EF.Up2Date
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.exe
+E:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.pdb
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe.config
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.pdb
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\MySql.Data.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Buffers.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Memory.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\ZstdSharp.dll
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.pdb
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\MySql.Data.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Buffers.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Memory.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.xml
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.AssemblyReference.cache
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Form1.resources
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Properties.Resources.resources
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.GenerateResource.cache
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.CoreCompileInputs.cache
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consulta.33CA56EF.Up2Date
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.exe
+F:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.pdb
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe.config
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.exe
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\consultanobanco.pdb
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\MySql.Data.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Buffers.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Memory.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\ZstdSharp.dll
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.pdb
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Google.Protobuf.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\K4os.Hash.xxHash.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\MySql.Data.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Buffers.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.IO.Pipelines.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Memory.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Numerics.Vectors.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.AssemblyReference.cache
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Form1.resources
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.Properties.Resources.resources
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.GenerateResource.cache
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.csproj.CoreCompileInputs.cache
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consulta.33CA56EF.Up2Date
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.exe
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.pdb
+D:\Backup Programação C# DomBosco\Ordem Aulas\Projeto8MySql\consultanobanco\consultanobanco\obj\Debug\consultanobanco.exe.config
